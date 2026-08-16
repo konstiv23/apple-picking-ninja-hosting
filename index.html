@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Apple Picking Ninja</title>
+        <meta
+            name="description"
+            content="Pick apples with a sword to not dissapoint the clan"
+        />
+        <meta name="keywords" content="sonic speed" />
+
+        <meta
+            property="og:image"
+            content="https://konstiv23.github.io/apple-picking-ninja-hosting/apn-cover-1080p.webp"
+        />
+        <meta property="og:title" content="Apple Picking Ninja" />
+        <meta
+            property="og:description"
+            content="Pick apples with a sword to not dissapoint the clan"
+        />
+        <meta
+            property="og:url"
+            content="https://konstiv23.github.io/apple-picking-ninja-hosting/"
+        />
+        <meta property="og:type" content="game" />
+
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Apple Picking Ninja" />
+        <meta
+            name="twitter:description"
+            content="Pick apples with a sword to not dissapoint the clan"
+        />
+        <meta
+            name="twitter:image"
+            content="https://konstiv23.github.io/apple-picking-ninja-hosting/apn-cover-1080p.webp"
+        />
+      <script type="module" crossorigin src="/apple-picking-ninja-hosting/assets/index-Cm4KVjlS.js"></script>
+      <link rel="stylesheet" crossorigin href="/apple-picking-ninja-hosting/assets/index-D-AozvDB.css">
+    </head>
+    <body>
+        <div id="fullscreen-and-restart">
+            <button id="restart-button">↻</button>
+            <button id="fullscreen-button">⛶</button>
+        </div>
+
+        <div id="debug-info"></div>
+
+        <main>
+            <canvas id="three-canvas"></canvas>
+
+            <div id="circle">
+                <div id="arrow-wrapper">
+                    <div id="arrow" class="hidden"></div>
+                </div>
+            </div>
+
+            <div id="score">0</div>
+
+            <div id="character-container">
+                <div id="character-container-inner">
+                    <img class="img-one" src="character-running-1.webp" />
+                    <img class="img-two" src="character-running-2.webp" />
+                </div>
+            </div>
+        </main>
+
+        <dialog id="finished-dialog">
+            <div id="finished-dialog-main">
+                <h2 id="finished-score">0</h2>
+                <div id="finished-star-rating">
+                    <span class="vivid-star"></span
+                    ><span class="gray-star"></span>
+                </div>
+                <button id="finished-ok-button">OK</button>
+            </div>
+        </dialog>
+
+        <dialog id="difficulty-dialog">
+            <div id="difficulty-dialog-main">
+                <div id="difficulty-buttons"></div>
+                <details>
+                    <summary>Asset credits</summary>
+                    Ninja Character PSX Style by vinrax, CC Attribution license
+                </details>
+            </div>
+        </dialog>
+
+    </body>
+</html>
